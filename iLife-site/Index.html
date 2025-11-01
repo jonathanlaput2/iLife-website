@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iLiFE Sanitary Pad | Safe • Comfortable • Trusted</title>
+  <meta name="description" content="iLiFE Far-Infrared Negative Ion Nano-Silver Magnetic-Powered Pad. No fluorescent whitening agents. No fragrance added. Breathable, ultra-soft, and hygienic.">
+  <style>
+    :root {
+      --primary: #ff7f32;
+      --bg: #f3f7fa;
+      --card: #ffffff;
+      --text: #222;
+      --muted: #606975;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      background: linear-gradient(135deg, #e9f5ff 0%, #ffffff 100%);
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo {
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: flex;
+      gap: 6px;
+      align-items: center;
+    }
+    .badge {
+      background: rgba(255,127,50,0.12);
+      color: var(--primary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.70rem;
+      font-weight: 600;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .hero {
+      background: linear-gradient(135deg, #ffffff 0%, #daf0ff 100%);
+      border-radius: 26px;
+      padding: 26px 20px 16px;
+      display: grid;
+      gap: 20px;
+    }
+    .hero-title {
+      font-size: 1.7rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .hero-sub {
+      color: #435062;
+    }
+    .cta-row {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 14px;
+    }
+    .btn-primary {
+      background: var(--primary);
+      border: none;
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-weight: 600;
+      cursor: pointer;
+      font-size: 0.9rem;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-ghost {
+      border: 1px solid rgba(0,0,0,0.07);
+      background: #fff;
+      border-radius: 999px;
+      padding: 10px 18px;
+      display: inline-flex;
+      gap: 6px;
+      align-items: center;
+      font-size: 0.85rem;
+      color: #2d3845;
+      text-decoration: none;
+    }
+    .hero-card {
+      background: rgba(255,255,255,0.55);
+      border: 1px solid rgba(204,221,234,0.4);
+      border-radius: 22px;
+      padding: 12px 14px;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .hero-card small {
+      display: block;
+      font-size: 0.68rem;
+      color: #5f6c7e;
+    }
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-top: 28px;
+      margin-bottom: 10px;
+    }
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+    @media (min-width: 720px) {
+      .hero {
+        grid-template-columns: 1.1fr 0.9fr;
+        align-items: center;
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .grid-4 {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+    .feature-card {
+      background: var(--card);
+      border-radius: 18px;
+      padding: 14px 16px 14px;
+      border: 1px solid rgba(214,228,235,0.7);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .feature-title {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .feature-text {
+      font-size: 0.75rem;
+      color: #5a6773;
+    }
+    .prod-list {
+      background: #fff;
+      border-radius: 20px;
+      border: 1px solid rgba(214,228,235,0.7);
+      overflow: hidden;
+    }
+    .prod-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 14px;
+      border-bottom: 1px solid rgba(0,0,0,0.04);
+    }
+    .prod-item:last-child {
+      border-bottom: none;
+    }
+    .prod-name {
+      font-weight: 600;
+      font-size: 0.82rem;
+    }
+    .prod-meta {
+      font-size: 0.75rem;
+      color: #6c7b89;
+    }
+    .tag {
+      background: rgba(255,127,50,0.11);
+      color: var(--primary);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.7rem;
+      color: #8693a1;
+      padding: 28px 12px 50px;
+    }
+    .floating-buy {
+      position: fixed;
+      bottom: 14px;
+      right: 14px;
+      left: 14px;
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: flex-end;
+      pointer-events: none;
+    }
+    .floating-buy a {
+      pointer-events: auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      iLiFE
+      <span class="badge">Official</span>
+    </div>
+    <a href="#order" class="btn-primary" style="padding:8px 16px;font-size:0.8rem;">Buy Now</a>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="badge" style="margin-bottom:10px;">No Fluorescent • No Fragrance</p>
+        <h1 class="hero-title">Far-Infrared Negative Ion Magnetic-Powered Pad</h1>
+        <p class="hero-sub">Safe • Comfortable • Trusted — one thin pad is all you need during your monthly cycle.</p>
+        <div class="cta-row">
+          <a href="#order" class="btn-primary">Buy Now</a>
+          <a href="#sizes" class="btn-ghost">View Sizes</a>
+        </div>
+        <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+          <div class="hero-card">
+            <div>
+              <strong>No Fluorescent Agents</strong>
+              <small>Gentle on intimate area</small>
+            </div>
+          </div>
+          <div class="hero-card">
+            <div>
+              <strong>No Fragrance Added</strong>
+              <small>For sensitive skin</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="https://dummyimage.com/480x280/e8f5ff/222&text=iLiFE+Pads" alt="iLiFE Pads" style="width:100%;border-radius:18px;display:block;">
+      </div>
+    </section>
+
+    <h2 class="section-title">Why iLiFE?</h2>
+    <div class="grid grid-4">
+      <div class="feature-card">
+        <div class="feature-title">Far-Infrared & Negative Ions</div>
+        <div class="feature-text">Supports freshness, pH balance, and hygienic protection.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-title">Nano-Silver + Magnetic Core</div>
+        <div class="feature-text">Helps inhibit bacteria and promote better comfort.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-title">Super Absorbent Polymer</div>
+        <div class="feature-text">Dry, leak-free, and non-stuffy — even on busy days.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-title">Breathable Backsheet</div>
+        <div class="feature-text">Air-permeable, moisture-proof, more hygienic.</div>
+      </div>
+    </div>
+
+    <h2 id="sizes" class="section-title">Product Lineup</h2>
+    <div class="prod-list">
+      <div class="prod-item">
+        <div>
+          <div class="prod-name">Pantyliners</div>
+          <div class="prod-meta">155mm • 30 pcs</div>
+        </div>
+        <span class="tag">Daily</span>
+      </div>
+      <div class="prod-item">
+        <div>
+          <div class="prod-name">Mini Pad</div>
+          <div class="prod-meta">190mm • 20 pcs</div>
+        </div>
+        <span class="tag">Light Flow</span>
+      </div>
+      <div class="prod-item">
+        <div>
+          <div class="prod-name">Daytime Pad</div>
+          <div class="prod-meta">245mm • 10 pcs</div>
+        </div>
+        <span class="tag">Regular</span>
+      </div>
+      <div class="prod-item">
+        <div>
+          <div class="prod-name">Overnight Pad</div>
+          <div class="prod-meta">290mm • 8 pcs</div>
+        </div>
+        <span class="tag">Heavy</span>
+      </div>
+      <div class="prod-item">
+        <div>
+          <div class="prod-name">Extra Long Overnight</div>
+          <div class="prod-meta">360mm • 6 pcs</div>
+        </div>
+        <span class="tag">Max Protection</span>
+      </div>
+    </div>
+
+    <h2 id="order" class="section-title">Order iLiFE Set</h2>
+    <div class="grid">
+      <div class="feature-card">
+        <div class="feature-title" style="font-size:1rem;">Sanitary Napkin Set 1 (x3 packs)</div>
+        <p class="feature-text" style="margin-top:6px;">
+          ✅ Pantyliner (30 pcs) <br>
+          ✅ Daytime (10 pcs) <br>
+          ✅ Overnight (8 pcs)
+        </p>
+        <p style="margin-top:6px;">
+          <strong style="font-size:1.1rem;color:#222;">₱641 BP</strong>
+          <span style="color:#98a1ac;font-size:0.75rem;">(₱2,500 N-BP)</span>
+        </p>
+        <a href="#" class="btn-primary">Buy Now</a>
+        <p class="feature-text" style="margin-top:8px;font-size:0.7rem;">
+          *For COD/Philippines orders: message us on Facebook Page.
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      iLiFE Sanitary Pad — Far-Infrared Negative Ion Nano-Silver Magnetic-Powered Pad. No fluorescent whitening agents. No fragrance added.
+    </footer>
+  </main>
+
+  <div class="floating-buy">
+    <a href="#order" class="btn-primary">Buy Now</a>
+  </div>
+</body>
+</html>
